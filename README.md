@@ -101,13 +101,13 @@ books.json.
 
 Настройка программы:
 
-##Шаг 1. Склонируйте проект с гитхаба:
+## Шаг 1. Склонируйте проект с гитхаба:
 
 ```bash
-git clone https://github.com/Gasuaska/haplotypes_research.git
+git clone https://github.com/Gasuaska/books_parser_study.git
 ```
 
-##Шаг 2. Настройте виртуальное окружение и установите зависимости:
+## Шаг 2. Настройте виртуальное окружение и установите зависимости:
 
 Настройка виртуального окружения: 
 
@@ -143,7 +143,7 @@ source venv/bin/activate
 pip install -r requirements.txt
 ```
 
-##Шаг 3. Запуск программы:
+## Шаг 3. Запуск программы:
 
 Команда для Windows:
 
@@ -157,7 +157,7 @@ python main.py
 python3 main.py
 ```
 
-##Шаг 4. Просмотр логов
+## Шаг 4. Просмотр логов
 
 Все логи содержатся в **parser_log.log**.
 

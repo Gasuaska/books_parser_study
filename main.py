@@ -72,7 +72,7 @@ if __name__ == '__main__':
     all_covers = {}
     for book in all_books:
         safe_name = re.sub(
-            r'[\\/:"*?<>|]+', '_', book['title'], '_', book['upc'])
+            r'[\\/:"*?<>|]+', '_', f'{book['title']}_{book['upc']}')
         all_covers[safe_name] = book['cover_url']
         
     asyncio.run(download_all_covers(all_covers))
